@@ -1,16 +1,47 @@
-# React + Vite
+# Khaled online store – E-commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive e-commerce website built with React. NEXORA provides users with a smooth shopping experience, allowing them to browse products, view product details, and manage their shopping cart.
 
-Currently, two official plugins are available:
+##  Live Demo
+[View Live Website](PUT_YOUR_VERCEL_LINK_HERE)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Features
+- Responsive design for desktop, tablet, and mobile.
+- Browse and explore products.
+- Product details pages.
+- Add products to the shopping cart.
+- Increase and decrease product quantities.
+- Remove products from the cart.
+- Persistent cart data using Local Storage.
+- Dynamic product data fetched from an external API.
+- Toast notifications.
+- Multi-page navigation.
 
-## React Compiler
+##  Technologies Used
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router
+- Context API
+- Axios
+- Framer Motion
+- React Hot Toast
+- DummyJSON API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Installation
 
-## Expanding the ESLint configuration
+1. Clone the repository:
+   `git clone YOUR_REPOSITORY_URL`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Navigate to the project folder:
+   `cd ecommerce-react`
+
+3. Install dependencies:
+   `npm install`
+
+4. Start the development server:
+   `npm run dev`
+
+## Author
+Khaled Yassin
