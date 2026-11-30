@@ -1,9 +1,11 @@
 # Khaled online store – E-commerce Website
 
+
+
 A modern and responsive e-commerce website built with React. NEXORA provides users with a smooth shopping experience, allowing them to browse products, view product details, and manage their shopping cart.
 
 ##  Live Demo
-[View Live Website](PUT_YOUR_VERCEL_LINK_HERE)
+[View Live Website](https://ecommerce-react-one-silk.vercel.app/)
 
 ##  Features
 - Responsive design for desktop, tablet, and mobile.
